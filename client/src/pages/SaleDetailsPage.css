@@ -1,0 +1,36 @@
+.sale-details-page h2 {
+  color: #343a40;
+  margin-bottom: 1.5rem;
+}
+
+.sale-details-page .card {
+  border: 1px solid #e9ecef;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.sale-details-page .card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  padding: 1rem 1.25rem;
+}
+
+.sale-details-page .card-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #343a40;
+}
+
+.sale-details-page .card-body {
+  padding: 1.25rem;
+}
+
+.sale-details-page .card-body p {
+  margin-bottom: 0.5rem;
+}
+
+.sale-details-page .table th,
+.sale-details-page .table td {
+  vertical-align: middle;
+}

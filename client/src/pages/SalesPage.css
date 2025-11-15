@@ -1,0 +1,58 @@
+.sales-page {
+  padding: 20px;
+}
+
+.sales-page h2 {
+  color: #343a40;
+  margin-bottom: 1.5rem;
+}
+
+.sales-page .card {
+  border: 1px solid #e9ecef;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.sales-page .card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  padding: 1rem 1.25rem;
+}
+
+.sales-page .card-header h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #343a40;
+}
+
+.sales-page .card-body {
+  padding: 1.25rem;
+}
+
+.sales-page .table th,
+.sales-page .table td {
+  vertical-align: middle;
+}
+
+/* Reusing search styles from ClientList/PropertyList */
+.sales-page .search-container {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 1.5rem;
+}
+
+.sales-page .search-input {
+  padding-left: 2.5rem;
+  height: calc(2.25rem + 2px);
+}
+
+.sales-page .search-icon {
+  position: absolute;
+  top: 50%;
+  left: 0.75rem;
+  transform: translateY(-50%);
+  color: #6c757d;
+  pointer-events: none;
+}
